@@ -1,1 +1,1 @@
-Welcome to the store wiki!
+学习学习
