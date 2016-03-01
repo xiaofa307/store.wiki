@@ -28,8 +28,8 @@
 
 
 >Thread[pool-1-thread-1,5,main]
-'Thread[pool-1-thread-2,5,main]
-'Thread[pool-1-thread-3,5,main]
-'sleep
-'Thread[pool-1-thread-3,5,main]
-'Thread[pool-1-thread-1,5,main]
+>Thread[pool-1-thread-2,5,main]
+>Thread[pool-1-thread-3,5,main]
+>sleep
+>Thread[pool-1-thread-3,5,main]
+>Thread[pool-1-thread-1,5,main]
